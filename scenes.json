@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "scn_0001",
+      "title": "Quick comeback",
+      "genre": "comedy",
+      "difficulty": 2,
+      "youtubeId": "dQw4w9WgXcQ",
+      "startSec": 42.0,
+      "endSec": 66.0,
+      "lines": [
+        { "id": "ln_0001", "startSec": 42.3, "endSec": 45.2, "textEn": "Come on, you can't be serious.", "hintRu": "Да ладно, ты же не серьёзно." },
+        { "id": "ln_0002", "startSec": 45.4, "endSec": 49.0, "textEn": "Oh, I'm serious. Dead serious.", "hintRu": "О, я серьёзно. Прямо очень." }
+      ]
+    },
+    {
+      "id": "scn_0002",
+      "title": "Suspicious detail",
+      "genre": "detective",
+      "difficulty": 3,
+      "youtubeId": "dQw4w9WgXcQ",
+      "startSec": 90.0,
+      "endSec": 115.0,
+      "lines": [
+        { "id": "ln_0003", "startSec": 91.0, "endSec": 94.8, "textEn": "That doesn't add up.", "hintRu": "Это не сходится." },
+        { "id": "ln_0004", "startSec": 95.0, "endSec": 99.0, "textEn": "Then tell me what I'm missing.", "hintRu": "Тогда скажи, чего я не вижу." }
+      ]
+    },
+    {
+      "id": "scn_0003",
+      "title": "Emotional moment",
+      "genre": "drama",
+      "difficulty": 3,
+      "youtubeId": "dQw4w9WgXcQ",
+      "startSec": 130.0,
+      "endSec": 160.0,
+      "lines": [
+        { "id": "ln_0005", "startSec": 132.0, "endSec": 136.0, "textEn": "I didn't mean to hurt you.", "hintRu": "Я не хотел(а) тебя ранить." },
+        { "id": "ln_0006", "startSec": 136.2, "endSec": 140.0, "textEn": "But you did. And it matters.", "hintRu": "Но ты ранил(а). И это важно." }
+      ]
+    }
+  ]
+}
