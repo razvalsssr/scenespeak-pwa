@@ -1,0 +1,16 @@
+{
+  "name": "SceneSpeak",
+  "short_name": "SceneSpeak",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "description": "Устный английский через короткие сцены 10–30 секунд.",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAArElEQVR4nO3YMQ6CMBQF0bG4/0+7yQYQvWm0cQmC0n1mGqQm3lKxw0w9o8l7c0r8wWkQAAAAAAAAAAAPC7m8m2cQ9hW0q2k0mWw9o1m5fK3eK8m8dWc2f0qk3w4x0Vqk1nXwzq9cQm0qk3bqgQe2qYb5o1mQ+Qb3o0mQ+Qb3o0mQ+Qb3o0mQ+Qb3o0mQ8Qb1nYk0w3gAAAAAAAAAAAP4B0jQyq7Y8s6kAAAAASUVORK5CYII=",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
